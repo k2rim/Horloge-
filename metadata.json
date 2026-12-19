@@ -1,0 +1,6 @@
+{
+  "name": "Horloge",
+  "description": "Application Android Horloge professionnelle avec heure et date d'aujourd'hui mises à jour en temps réel, horloge mondiale, chronomètre et minuteur.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

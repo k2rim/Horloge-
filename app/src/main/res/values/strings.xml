@@ -1,0 +1,101 @@
+<resources>
+    <string name="app_name">Horloge</string>
+
+    <!-- Navigation -->
+    <string name="nav_clock">Horloge</string>
+    <string name="nav_world">Monde</string>
+    <string name="nav_stopwatch">Chrono</string>
+    <string name="nav_timer">Minuteur</string>
+    <string name="nav_settings">Paramètres</string>
+
+    <!-- Clock Screen -->
+    <string name="clock_live_badge">EN DIRECT</string>
+    <string name="clock_mode_analog">Analogique</string>
+    <string name="clock_mode_digital">Numérique</string>
+    <string name="clock_week_format">Semaine %1$d</string>
+    <string name="clock_day_of_year_format">Jour %1$d/%2$d</string>
+    <string name="clock_day_progress_label">Progression de la journée</string>
+    <string name="clock_remaining_format">%1$s restant</string>
+    <string name="clock_utc_reference">Heure UTC</string>
+    <string name="clock_local_timezone">Fuseau local</string>
+    <string name="clock_toggle_style_desc">Changer le style d’horloge</string>
+    <string name="clock_open_settings_desc">Ouvrir les paramètres</string>
+    <string name="clock_dial_content_desc">Horloge analogique en temps réel</string>
+
+    <!-- World Clock -->
+    <string name="world_title">Horloge mondiale</string>
+    <string name="world_subtitle">Fuseaux horaires synchronisés en temps réel</string>
+    <string name="world_add_city">Ajouter une ville</string>
+    <string name="world_search_hint">Rechercher une ville ou un pays…</string>
+    <string name="world_empty_title">Aucune ville sélectionnée</string>
+    <string name="world_empty_subtitle">Appuyez sur + pour suivre l’heure dans le monde.</string>
+    <string name="world_no_results">Aucune ville trouvée</string>
+    <string name="world_remove_city_desc">Supprimer cette ville</string>
+    <string name="world_same_time">Même heure</string>
+    <string name="world_today">Aujourd’hui</string>
+    <string name="world_tomorrow">Demain</string>
+    <string name="world_yesterday">Hier</string>
+    <string name="world_day_indicator">Jour</string>
+    <string name="world_night_indicator">Nuit</string>
+
+    <!-- Stopwatch -->
+    <string name="stopwatch_title">Chronomètre</string>
+    <string name="stopwatch_subtitle">Précision au centième de seconde</string>
+    <string name="stopwatch_start">Démarrer</string>
+    <string name="stopwatch_pause">Pause</string>
+    <string name="stopwatch_resume">Reprendre</string>
+    <string name="stopwatch_lap">Tour</string>
+    <string name="stopwatch_reset">Réinitialiser</string>
+    <string name="stopwatch_laps_title">Temps intermédiaires</string>
+    <string name="stopwatch_col_lap">Tour</string>
+    <string name="stopwatch_col_split">Intermédiaire</string>
+    <string name="stopwatch_col_total">Total</string>
+    <string name="stopwatch_best">Meilleur</string>
+    <string name="stopwatch_slowest">Plus lent</string>
+    <string name="stopwatch_empty_laps">Appuyez sur « Tour » pendant le chronométrage pour enregistrer vos temps intermédiaires.</string>
+
+    <!-- Timer -->
+    <string name="timer_title">Minuteur</string>
+    <string name="timer_subtitle">Décompte avec alerte sonore et haptique</string>
+    <string name="timer_presets_title">Raccourcis rapides</string>
+    <string name="timer_hours">Heures</string>
+    <string name="timer_minutes">Minutes</string>
+    <string name="timer_seconds">Secondes</string>
+    <string name="timer_end_at">Fin à %1$s</string>
+    <string name="timer_finished_title">Temps écoulé</string>
+    <string name="timer_finished_subtitle">Votre minuteur est arrivé à terme.</string>
+    <string name="timer_dismiss">Arrêter l’alerte</string>
+    <string name="timer_restart">Relancer</string>
+    <string name="timer_start">Lancer</string>
+    <string name="timer_pause">Pause</string>
+    <string name="timer_resume">Reprendre</string>
+    <string name="timer_reset">Réinitialiser</string>
+    <string name="timer_add_minute">+1 min</string>
+    <string name="timer_increase_desc">Augmenter</string>
+    <string name="timer_decrease_desc">Diminuer</string>
+
+    <!-- Settings -->
+    <string name="settings_title">Paramètres</string>
+    <string name="settings_back_desc">Retour</string>
+    <string name="settings_section_display">Affichage de l’heure</string>
+    <string name="settings_format_24h">Format 24 heures</string>
+    <string name="settings_format_24h_desc">Utiliser 14:30 au lieu de 2:30 PM</string>
+    <string name="settings_show_seconds">Afficher les secondes</string>
+    <string name="settings_show_seconds_desc">Mettre à jour les secondes sur l’affichage numérique</string>
+    <string name="settings_sweep_hand">Trotteuse fluide</string>
+    <string name="settings_sweep_hand_desc">Balayage continu façon montre mécanique</string>
+    <string name="settings_default_mode">Cadran par défaut</string>
+    <string name="settings_section_appearance">Apparence &amp; confort</string>
+    <string name="settings_theme">Thème</string>
+    <string name="settings_theme_system">Système</string>
+    <string name="settings_theme_dark">Obsidienne</string>
+    <string name="settings_theme_light">Platine</string>
+    <string name="settings_keep_awake">Garder l’écran allumé</string>
+    <string name="settings_keep_awake_desc">Empêcher la mise en veille pendant l’utilisation</string>
+    <string name="settings_haptics">Retour haptique</string>
+    <string name="settings_haptics_desc">Vibrations discrètes lors des actions clés</string>
+    <string name="settings_section_about">Synchronisation système</string>
+    <string name="settings_timezone_label">Fuseau horaire</string>
+    <string name="settings_offset_label">Décalage UTC</string>
+    <string name="settings_version_label">Version de l’application</string>
+</resources>
